@@ -12,7 +12,6 @@ module Apirails
     config.autoload_lib(ignore: %w[assets tasks])
 
     config.time_zone = "La Paz"                                   # Configuração do Time Zone
-    config.i18n.default_locale = :'pt-BR'                         # Configuração do idioma padrão
 
     config.api_only = true
   end
